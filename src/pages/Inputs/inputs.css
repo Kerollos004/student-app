@@ -1,0 +1,96 @@
+.container{
+    background-color: #242424;
+    width: 100%;
+    min-height: 100vh;
+    grid-template-columns: repeat(2,1fr);
+    gap: 25px;
+    padding: 30px;
+    display: grid;
+}
+
+.app {
+    padding: 20px;
+    background-color: dimgrey;
+    height: fit-content;
+    border-radius: 20px;
+}
+.app h3{
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 30px;
+}
+.app form{
+    display: grid;
+    grid-template-columns: repeat(2 , 1fr);
+    gap: 15px;
+    align-items: center;
+}
+.app form input {
+    padding: 8px;
+    background-color: transparent;
+    border: 1px solid ;
+    border-radius: 20px;
+    color: black;
+}
+.app form input::placeholder{
+    color: black;
+}
+.radios{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.radios input{
+    accent-color: black;
+}
+.app form select{
+    padding: 8px;
+    border-radius: 20px;
+}
+.app button{
+    grid-column: span 2 ;
+    padding: 10px;
+    text-align: center;
+    color: black;
+    border: 1px solid black;
+    border-radius: 20px;
+}
+.app form .file{
+    grid-column: span 2;
+}
+.app button:hover{
+    background-color: black;
+    color: white;
+}
+.alert{
+    position: fixed;
+    top: -100%;
+    left: 50%;
+    transform: translatex(-50%);
+    padding: 20px;
+    border-radius: 20px;
+    background-color: rgb(255, 255, 255);
+    text-align: center;
+}
+.alert a{
+    margin-top: 15px;
+    padding: 12px 25px;
+    color: black;
+    border: 1px solid black;
+        border-radius: 20px;
+}
+.alert a:hover{
+    color: white;
+    background-color: black;
+}
+.alert.active{
+    top: 0;
+}
+@media screen and (max-width:768px) {
+    .app form , .container{
+        grid-template-columns: 1fr;
+    }
+    .app form button ,  .app form .file{
+        grid-column: span 1;
+    }
+}
